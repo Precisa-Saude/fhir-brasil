@@ -1,3 +1,9 @@
+## [3.6.0](https://github.com/Precisa-Saude/fhir-brasil/compare/v3.5.1...v3.6.0) (2026-12-06)
+
+### Features
+
+* **core:** adiciona taxa metabólica de repouso medida ([#191](https://github.com/Precisa-Saude/fhir-brasil/issues/191)) ([ff846ff](https://github.com/Precisa-Saude/fhir-brasil/commit/ff846ff9267cf415388d424d3555c8279abc1faf))
+
 ## [3.5.1](https://github.com/Precisa-Saude/fhir-brasil/compare/v3.5.0...v3.5.1) (2026-11-22)
 
 ### Bug Fixes

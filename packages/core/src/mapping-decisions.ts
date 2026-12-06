@@ -64,7 +64,7 @@ function nameOnly(loinc: string): MappingDecision {
 
 export const MAPPING_DECISIONS: Record<string, MappingDecision> = {
   MeasuredRMR: {
-    evidence: ['name', 'unit'],
+    evidence: ['name'],
     loinc: '69429-9',
     settledBy: 'name',
     siblingsRejected: [

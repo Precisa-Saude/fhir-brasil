@@ -3133,6 +3133,16 @@ export const BIOMARKER_DEFINITIONS: BiomarkerDefinition[] = [
     unit: 'kcal/d',
   },
 
+  {
+    code: 'MeasuredRMR',
+    loinc: '69429-9',
+    names: {
+      en: ['Measured Resting Metabolic Rate', 'Measured RMR'],
+      pt: ['Taxa metabólica de repouso medida', 'Gasto energético de repouso medido'],
+    },
+    section: 'OTH',
+    unit: 'kcal/d',
+  },
   // Antropometria
   {
     code: 'WaistCircumference',

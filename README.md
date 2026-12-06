@@ -150,18 +150,18 @@ echo "Hemoglobina 14.5 g/dL Glicose 99 mg/dL" | fhir-ocr codes --json
 
 Medido no `@precisa-saude/fhir@3.5.1`, gerado por `pnpm catalog:counts`.
 
-- **277 biomarcadores** definidos, dos quais **230 têm código LOINC** (83,0%) e 47 não têm.
-- **236 códigos LOINC aceitos** na busca por código: os 230 canônicos, as variantes por método e os aliases de códigos que o LOINC aposentou.
+- **278 biomarcadores** definidos, dos quais **231 têm código LOINC** (83,1%) e 47 não têm.
+- **237 códigos LOINC aceitos** na busca por código: os 231 canônicos, as variantes por método e os aliases de códigos que o LOINC aposentou.
 - **198 faixas de referência**, com variantes por sexo e idade.
 - **11 seções de serviço** (HL7 v2-0074), a categoria que sai no `DiagnosticReport`: da classe do LOINC, ou declarada no exame sem LOINC.
-- **Registro de decisão** dos 230 mapeamentos: 53 com evidência além do nome (unidade, material, método ou bula), 177 escolhidos só pelo nome, 0 com revisão independente. A ficha de cada um sai em `fhir-bio decision <código>`.
+- **Registro de decisão** dos 231 mapeamentos: 54 com evidência além do nome (unidade, material, método ou bula), 177 escolhidos só pelo nome, 0 com revisão independente. A ficha de cada um sai em `fhir-bio decision <código>`.
 
 | Seção                              | Biomarcadores | Com LOINC | Exemplos                                                                    |
 | ---------------------------------- | ------------: | --------: | --------------------------------------------------------------------------- |
 | Bioquímica (`CH`)                  |           128 |       128 | ApoB, HDL, HDL_Large, CRP, LDL                                              |
 | Hematologia (`HM`)                 |            33 |        33 | Basophils, Basophils_Abs, Eosinophils, Eosinophils_Abs, Lymphocytes         |
 | Radiologia (densitometria) (`RAD`) |            31 |         8 | BMC, VATVolume, VATMass, AndroidGynoidRatio, AndroidFatPct                  |
-| Outros (medida corporal) (`OTH`)   |            28 |        14 | BMI, BodyFatPct, FatMass, LeanMass, FatFreeMass                             |
+| Outros (medida corporal) (`OTH`)   |            29 |        15 | BMI, BodyFatPct, FatMass, LeanMass, FatFreeMass                             |
 | Urinálise (`URN`)                  |            20 |        20 | Appearance_Urine, Bacteria_Urine, Bilirubin_Urine, Blood_Urine, Color_Urine |
 | Sorologia (`SR`)                   |            18 |        18 | AntiThyroglobulin, AntiTPO, ANA_Screen, RheumatoidFactor, AntiCCP           |
 | Tomografia (`CT`)                  |            10 |         0 | CAC, CAC_LMA, CAC_LAD, CAC_LCX, CAC_RCA                                     |
@@ -169,7 +169,7 @@ Medido no `@precisa-saude/fhir@3.5.1`, gerado por `pnpm catalog:counts`.
 | Banco de sangue (`BLB`)            |             2 |         2 | ABO_Group, Rh_Type                                                          |
 | Imunologia (`IMM`)                 |             2 |         2 | IgE_E1_CatDander, IgE_GX1_Grasses                                           |
 | Genética (`GE`)                    |             1 |         1 | APOE_Genotype                                                               |
-| **Total**                          |       **277** |   **230** |                                                                             |
+| **Total**                          |       **278** |   **231** |                                                                             |
 
 ### Os 47 sem LOINC, e por quê
 

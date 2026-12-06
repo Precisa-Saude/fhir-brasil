@@ -1,7 +1,7 @@
 ValueSet: BRLabTestVS
 Id: br-lab-test-vs
 Title: "BR Lab Test ValueSet"
-Description: "Códigos LOINC para exames laboratoriais suportados pelo fhir-brasil. Gerado automaticamente a partir de 230 biomarcadores com código LOINC no pacote core."
+Description: "Códigos LOINC para exames laboratoriais suportados pelo fhir-brasil. Gerado automaticamente a partir de 231 biomarcadores com código LOINC no pacote core."
 
 * $LOINC#90909-3 "Razão Ácido Araquidônico/EPA"
 * $LOINC#883-9 "Grupo ABO"
@@ -149,6 +149,7 @@ Description: "Códigos LOINC para exames laboratoriais suportados pelo fhir-bras
 * $LOINC#785-6 "Hemoglobina Corpuscular Média"
 * $LOINC#786-4 "Concentração de Hemoglobina Corpuscular Média"
 * $LOINC#787-2 "Volume Corpuscular Médio"
+* $LOINC#69429-9 "Taxa metabólica de repouso medida"
 * $LOINC#5685-3 "Mercúrio"
 * $LOINC#14957-5 "Albumina Urinária"
 * $LOINC#13964-2 "Ácido Metilmalônico"

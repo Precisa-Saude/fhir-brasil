@@ -63,6 +63,15 @@ function nameOnly(loinc: string): MappingDecision {
 }
 
 export const MAPPING_DECISIONS: Record<string, MappingDecision> = {
+  MeasuredRMR: {
+    evidence: ['name', 'unit'],
+    loinc: '69429-9',
+    settledBy: 'name',
+    siblingsRejected: [
+      { loinc: '82278-3', reason: 'Exige média de um minuto, que o exame não informa.' },
+      { loinc: '82286-6', reason: 'Estimativa de repouso, não a medida do teste.' },
+    ],
+  },
   AA_EPA_Ratio: nameOnly('90909-3'),
   ABO_Group: nameOnly('883-9'),
   Adiponectin: nameOnly('47828-9'),

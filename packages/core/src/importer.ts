@@ -98,6 +98,19 @@ function resolveBiomarkerCode(observation: FHIRObservation): {
   const coding = observation.code?.coding ?? [];
   const loincCode = coding.find((c) => c.system === LOINC_SYSTEM)?.code;
   const declaredCode = coding.find((c) => c.system === BIOMARKER_CODE_SYSTEM)?.code;
+  const restingRate = codeToLoinc('MeasuredRMR');
+  if (loincCode && (loincCode === restingRate || declaredCode === 'MeasuredRMR')) {
+    if (
+      declaredCode !== 'MeasuredRMR' ||
+      coding.some((c) => c.system === LOINC_SYSTEM && c.code !== restingRate)
+    ) {
+      return {
+        loincCode,
+        reason:
+          'Measured RMR requires an explicit measured biomarker coding consistent with the LOINC coding.',
+      };
+    }
+  }
 
   const seenCodes = [
     ...(loincCode ? [`LOINC ${loincCode}`] : []),

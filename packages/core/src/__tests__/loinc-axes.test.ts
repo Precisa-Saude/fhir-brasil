@@ -101,6 +101,7 @@ const PROPERTIES_BY_UNIT: Record<string, string[]> = {
   // MCHC é massa/volume *por hemácia* (EntMCnc).
   'g/dL': ['MCnc', 'EntMCnc'],
   kg: ['Mass'],
+  'kcal/d': ['EngRat'],
   'kg/m²': ['Ratio'],
   mm: ['Len'],
   pg: ['EntMass'],

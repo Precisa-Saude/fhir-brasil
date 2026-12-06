@@ -1,6 +1,6 @@
 {
-  "acceptedLoincCodes": 236,
-  "biomarkers": 277,
+  "acceptedLoincCodes": 237,
+  "biomarkers": 278,
   "bySection": [
     {
       "count": 128,
@@ -24,11 +24,11 @@
       "withLoinc": 8
     },
     {
-      "count": 28,
+      "count": 29,
       "examples": ["BMI", "BodyFatPct", "FatMass", "LeanMass", "FatFreeMass"],
       "pt": "Outros (medida corporal)",
       "section": "OTH",
-      "withLoinc": 14
+      "withLoinc": 15
     },
     {
       "count": 20,
@@ -80,12 +80,12 @@
     },
     { "count": 1, "examples": ["APOE_Genotype"], "pt": "Genética", "section": "GE", "withLoinc": 1 }
   ],
-  "decisions": { "nameOnly": 177, "reviewed": 0, "withEvidence": 53 },
-  "loincCoveragePct": 83,
+  "decisions": { "nameOnly": 178, "reviewed": 0, "withEvidence": 53 },
+  "loincCoveragePct": 83.1,
   "referenceRanges": 198,
   "sections": 11,
   "version": "3.5.1",
-  "withLoinc": 230,
+  "withLoinc": 231,
   "withoutLoinc": 47,
   "withoutLoincByReason": { "ambiguous": 4, "no-concept": 31, "pending-review": 12 }
 }

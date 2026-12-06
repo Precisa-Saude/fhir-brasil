@@ -4019,7 +4019,9 @@ for (const def of BIOMARKER_DEFINITIONS) {
     // região. Ver `loincToCodeAt`.
     if (def.bodySite) {
       bodySiteLoincs.set(def.loinc, [...(bodySiteLoincs.get(def.loinc) ?? []), def]);
-    } else {
+    } else if (def.code !== 'MeasuredRMR') {
+      // 69429-9 não especifica método. Só o código local distingue a
+      // calorimetria de uma taxa de repouso prevista na importação.
       loincToCodeMap.set(def.loinc, def.code);
     }
     codeToLoincMap.set(def.code, def.loinc);

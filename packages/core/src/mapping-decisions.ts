@@ -66,9 +66,14 @@ export const MAPPING_DECISIONS: Record<string, MappingDecision> = {
   MeasuredRMR: {
     evidence: ['name'],
     loinc: '69429-9',
+    note: '69429-9 descreve a taxa de repouso pontual e não especifica o método. A distinção entre medida e estimativa vem do laudo, não desse LOINC. Na importação, o código isolado não comprova calorimetria.',
     settledBy: 'name',
     siblingsRejected: [
-      { loinc: '82278-3', reason: 'Exige média de um minuto, que o exame não informa.' },
+      {
+        loinc: '82278-3',
+        reason:
+          'Especifica método Measured e média de um minuto (1M^mean). O laudo identifica o resultado do teste, mas não documenta a janela; não há evidência para atribuir esse intervalo.',
+      },
       { loinc: '82286-6', reason: 'Estimativa de repouso, não a medida do teste.' },
     ],
   },
